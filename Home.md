@@ -7,7 +7,7 @@
 ## Future plans
 - The primary use of this map is to give players an immersive and intuitive way to interact with the world in The Fertile Lands Dungeons and Dragons (v3.5) campaign; all modifications should be aligned with making the users' interaction more immersive or intuitive
 - There are UI features that are inconsistent across the page; these need to be remedied in the future
- - Floating panel v. JS-created buttons across the top
+ - (Completed) Floating panel v. JS-created buttons across the top
  - Clicking v. Hovering over objects to reveal additional information
 
 ## Thanks
